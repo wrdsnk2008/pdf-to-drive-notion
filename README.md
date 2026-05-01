@@ -1,6 +1,6 @@
 # PDF to Drive & Notion - Privacy Policy
 
-Last updated: [今日の日付、例: 2026-05-01]
+Last updated: 2026-05-01
 
 ## English
 
